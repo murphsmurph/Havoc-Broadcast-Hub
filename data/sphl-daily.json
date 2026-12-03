@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-02T08:28:51.012Z",
+ "fetchedAt": "2026-12-03T13:06:17.019Z",
  "sourceUrl": "https://cluster.leaguestat.com/download.php?client_code=sphl&file_path=daily-report/daily-report.html",
- "generatedDate": "2026-12-01",
+ "generatedDate": "2026-12-03",
  "standings": [
   {
    "team": "Quad City",
@@ -518,8 +518,8 @@
    "name": "Trevor LeDonne",
    "team": "EVV",
    "gp": 13,
-   "g": 4,
-   "a": 5,
+   "g": 3,
+   "a": 6,
    "pts": 9,
    "pm": 0,
    "pim": 0,
@@ -586,6 +586,19 @@
    "g": 1,
    "a": 7,
    "pts": 8,
+   "pm": 0,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Bryan Huggins",
+   "team": "FAY",
+   "gp": 16,
+   "g": 3,
+   "a": 4,
+   "pts": 7,
    "pm": 0,
    "pim": 0,
    "pp": 0,
@@ -1376,8 +1389,8 @@
    "name": "Trevor LeDonne",
    "team": "Evansville Thunderbolts",
    "gp": 13,
-   "g": 4,
-   "a": 5,
+   "g": 3,
+   "a": 6,
    "pts": 9,
    "pm": -9,
    "pim": 19,
@@ -1386,25 +1399,12 @@
    "gw": 1
   },
   {
-   "name": "Scott Kirton",
-   "team": "Evansville Thunderbolts",
-   "gp": 8,
-   "g": 4,
-   "a": 3,
-   "pts": 7,
-   "pm": 0,
-   "pim": 0,
-   "pp": 3,
-   "shg": 0,
-   "gw": 2
-  },
-  {
    "name": "Derek Contessa",
    "team": "Evansville Thunderbolts",
    "gp": 15,
    "g": 4,
-   "a": 3,
-   "pts": 7,
+   "a": 4,
+   "pts": 8,
    "pm": -3,
    "pim": 10,
    "pp": 2,
@@ -1416,8 +1416,8 @@
    "team": "Evansville Thunderbolts",
    "gp": 15,
    "g": 3,
-   "a": 4,
-   "pts": 7,
+   "a": 5,
+   "pts": 8,
    "pm": -8,
    "pim": 59,
    "pp": 0,
@@ -1436,6 +1436,19 @@
    "pp": 1,
    "shg": 0,
    "gw": 0
+  },
+  {
+   "name": "Scott Kirton",
+   "team": "Evansville Thunderbolts",
+   "gp": 8,
+   "g": 4,
+   "a": 2,
+   "pts": 6,
+   "pm": 0,
+   "pim": 0,
+   "pp": 3,
+   "shg": 0,
+   "gw": 2
   },
   {
    "name": "Dustin Hutton",
@@ -1467,9 +1480,9 @@
    "name": "Matt Koethe",
    "team": "Evansville Thunderbolts",
    "gp": 15,
-   "g": 2,
+   "g": 3,
    "a": 3,
-   "pts": 5,
+   "pts": 6,
    "pm": 0,
    "pim": 4,
    "pp": 0,
@@ -1486,6 +1499,32 @@
    "pm": 0,
    "pim": 12,
    "pp": 1,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Keighan Gerrie",
+   "team": "Evansville Thunderbolts",
+   "gp": 15,
+   "g": 0,
+   "a": 4,
+   "pts": 4,
+   "pm": -1,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "HSV",
+   "team": "Evansville Thunderbolts",
+   "gp": 15,
+   "g": 0,
+   "a": 4,
+   "pts": 4,
+   "pm": -1,
+   "pim": 0,
+   "pp": 0,
    "shg": 0,
    "gw": 0
   },
@@ -1518,7 +1557,7 @@
   {
    "name": "Blake Frost",
    "team": "Evansville Thunderbolts",
-   "gp": 10,
+   "gp": 9,
    "g": 1,
    "a": 1,
    "pts": 2,
@@ -1531,7 +1570,7 @@
   {
    "name": "Joey Berkopec",
    "team": "Evansville Thunderbolts",
-   "gp": 11,
+   "gp": 9,
    "g": 0,
    "a": 2,
    "pts": 2,
@@ -1867,6 +1906,19 @@
    "gw": 0
   },
   {
+   "name": "Bryan Huggins",
+   "team": "Fayetteville Marksmen",
+   "gp": 16,
+   "g": 3,
+   "a": 4,
+   "pts": 7,
+   "pm": 9,
+   "pim": 11,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "Ricky Boysen",
    "team": "Fayetteville Marksmen",
    "gp": 16,
@@ -1877,19 +1929,6 @@
    "pim": 10,
    "pp": 0,
    "shg": 1,
-   "gw": 0
-  },
-  {
-   "name": "Bryan Huggins",
-   "team": "Fayetteville Marksmen",
-   "gp": 16,
-   "g": 3,
-   "a": 3,
-   "pts": 6,
-   "pm": 9,
-   "pim": 11,
-   "pp": 0,
-   "shg": 0,
    "gw": 0
   },
   {
@@ -3050,6 +3089,32 @@
    "gw": 0
   },
   {
+   "name": "Mike Mercurio",
+   "team": "Macon Mayhem",
+   "gp": 14,
+   "g": 1,
+   "a": 0,
+   "pts": 1,
+   "pm": -8,
+   "pim": 15,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "KNX",
+   "team": "Macon Mayhem",
+   "gp": 14,
+   "g": 1,
+   "a": 0,
+   "pts": 1,
+   "pm": -8,
+   "pim": 15,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "Dominic Basse",
    "team": "Macon Mayhem",
    "gp": 7,
@@ -3693,7 +3758,7 @@
    "g": 1,
    "a": 4,
    "pts": 5,
-   "pm": 7,
+   "pm": 6,
    "pim": 8,
    "pp": 0,
    "shg": 0,
@@ -3836,7 +3901,7 @@
    "g": 0,
    "a": 0,
    "pts": 0,
-   "pm": -4,
+   "pm": -3,
    "pim": 0,
    "pp": 0,
    "shg": 0,
@@ -4099,6 +4164,19 @@
    "pm": 2,
    "pim": 7,
    "pp": 1,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Corey Cunningham",
+   "team": "Peoria Rivermen",
+   "gp": 14,
+   "g": 0,
+   "a": 2,
+   "pts": 2,
+   "pm": 1,
+   "pim": 6,
+   "pp": 0,
    "shg": 0,
    "gw": 0
   },
@@ -5487,7 +5565,7 @@
    },
    {
     "team": "EVV",
-    "pct": "22.4%"
+    "pct": "20.8%"
    },
    {
     "team": "ATH",
@@ -5506,12 +5584,12 @@
     "pct": "15.8%"
    },
    {
-    "team": "PD",
-    "pct": "8.2%"
-   },
-   {
     "team": "FAY",
     "pct": "13.0%"
+   },
+   {
+    "team": "PD",
+    "pct": "7.3%"
    }
   ],
   "pk": [
@@ -5520,16 +5598,16 @@
     "pct": "86.5%"
    },
    {
+    "team": "PD",
+    "pct": "75.9%"
+   },
+   {
     "team": "QC",
     "pct": "90.2%"
    },
    {
-    "team": "PD",
-    "pct": "74.1%"
-   },
-   {
     "team": "EVV",
-    "pct": "82.5%"
+    "pct": "84.1%"
    },
    {
     "team": "MAC",
@@ -5712,11 +5790,6 @@
    {
     "name": "Philippe Caron",
     "team": "MAC",
-    "val": "4"
-   },
-   {
-    "name": "Trevor LeDonne",
-    "team": "EVV",
     "val": "4"
    },
    {
@@ -6405,7 +6478,7 @@
     "A",
     "PTS"
    ],
-   "rows": 16
+   "rows": 17
   },
   {
    "title": "(untitled)",
@@ -6416,7 +6489,7 @@
     "GP",
     "G"
    ],
-   "rows": 5
+   "rows": 4
   },
   {
    "title": "(untitled)",
@@ -6540,7 +6613,7 @@
     "SHOTS",
     "PCT"
    ],
-   "rows": 4
+   "rows": 3
   },
   {
    "title": "(untitled)",
@@ -7170,7 +7243,7 @@
     "#",
     "DATES"
    ],
-   "rows": 3
+   "rows": 5
   },
   {
    "title": "(untitled)",
@@ -7873,7 +7946,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 34
+   "rows": 36
   },
   {
    "title": "(untitled)",
@@ -8033,7 +8106,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 30
+   "rows": 32
   },
   {
    "title": "(untitled)",
@@ -8153,7 +8226,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 33
+   "rows": 35
   },
   {
    "title": "(untitled)",
