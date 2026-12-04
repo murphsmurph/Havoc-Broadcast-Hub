@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-03T13:06:17.019Z",
+ "fetchedAt": "2026-12-04T19:35:31.553Z",
  "sourceUrl": "https://cluster.leaguestat.com/download.php?client_code=sphl&file_path=daily-report/daily-report.html",
- "generatedDate": "2026-12-03",
+ "generatedDate": "2026-12-04",
  "standings": [
   {
    "team": "Quad City",
@@ -2036,6 +2036,19 @@
    "gw": 0
   },
   {
+   "name": "Casper Soderling",
+   "team": "Fayetteville Marksmen",
+   "gp": 9,
+   "g": 0,
+   "a": 3,
+   "pts": 3,
+   "pm": 1,
+   "pim": 8,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "Ayodele Adeniye",
    "team": "Fayetteville Marksmen",
    "gp": 9,
@@ -2044,19 +2057,6 @@
    "pts": 2,
    "pm": 0,
    "pim": 35,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Casper Soderling",
-   "team": "Fayetteville Marksmen",
-   "gp": 9,
-   "g": 0,
-   "a": 2,
-   "pts": 2,
-   "pm": 1,
-   "pim": 8,
    "pp": 0,
    "shg": 0,
    "gw": 0
