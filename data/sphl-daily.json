@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-08T22:12:33.414Z",
+ "fetchedAt": "2026-12-10T01:16:37.914Z",
  "sourceUrl": "https://cluster.leaguestat.com/download.php?client_code=sphl&file_path=daily-report/daily-report.html",
- "generatedDate": "2026-12-08",
+ "generatedDate": "2026-12-09",
  "standings": [
   {
    "team": "Quad City",
@@ -1275,9 +1275,9 @@
    "g": 5,
    "a": 3,
    "pts": 8,
-   "pm": -3,
+   "pm": -2,
    "pim": 4,
-   "pp": 1,
+   "pp": 0,
    "shg": 0,
    "gw": 0
   },
@@ -1301,9 +1301,9 @@
    "g": 5,
    "a": 3,
    "pts": 8,
-   "pm": -2,
+   "pm": -1,
    "pim": 2,
-   "pp": 1,
+   "pp": 0,
    "shg": 0,
    "gw": 0
   },
@@ -1353,7 +1353,7 @@
    "g": 0,
    "a": 6,
    "pts": 6,
-   "pm": -4,
+   "pm": -3,
    "pim": 0,
    "pp": 0,
    "shg": 0,
@@ -1390,8 +1390,8 @@
    "team": "Birmingham Bulls",
    "gp": 10,
    "g": 0,
-   "a": 5,
-   "pts": 5,
+   "a": 4,
+   "pts": 4,
    "pm": -1,
    "pim": 4,
    "pp": 0,
@@ -1418,7 +1418,7 @@
    "g": 1,
    "a": 2,
    "pts": 3,
-   "pm": 1,
+   "pm": 2,
    "pim": 0,
    "pp": 1,
    "shg": 0,
@@ -1483,7 +1483,7 @@
    "g": 0,
    "a": 1,
    "pts": 1,
-   "pm": -3,
+   "pm": -2,
    "pim": 0,
    "pp": 0,
    "shg": 0,
@@ -2066,8 +2066,8 @@
    "team": "Fayetteville Marksmen",
    "gp": 18,
    "g": 6,
-   "a": 7,
-   "pts": 13,
+   "a": 6,
+   "pts": 12,
    "pm": 4,
    "pim": 22,
    "pp": 1,
@@ -2185,8 +2185,21 @@
    "g": 0,
    "a": 5,
    "pts": 5,
-   "pm": -6,
+   "pm": -7,
    "pim": 4,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Casper Soderling",
+   "team": "Fayetteville Marksmen",
+   "gp": 11,
+   "g": 0,
+   "a": 4,
+   "pts": 4,
+   "pm": 0,
+   "pim": 8,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -2244,27 +2257,14 @@
    "gw": 0
   },
   {
-   "name": "Casper Soderling",
+   "name": "Alex Davis",
    "team": "Fayetteville Marksmen",
-   "gp": 11,
+   "gp": 18,
    "g": 0,
    "a": 3,
    "pts": 3,
-   "pm": 0,
-   "pim": 8,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Nikolai Dulak",
-   "team": "Fayetteville Marksmen",
-   "gp": 3,
-   "g": 0,
-   "a": 2,
-   "pts": 2,
-   "pm": 1,
-   "pim": 0,
+   "pm": -3,
+   "pim": 13,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -2283,24 +2283,24 @@
    "gw": 0
   },
   {
-   "name": "Alex Davis",
-   "team": "Fayetteville Marksmen",
-   "gp": 18,
-   "g": 0,
-   "a": 2,
-   "pts": 2,
-   "pm": -3,
-   "pim": 13,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
    "name": "Chase Maxwell",
    "team": "Fayetteville Marksmen",
    "gp": 2,
    "g": 1,
    "a": 0,
+   "pts": 1,
+   "pm": 1,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Nikolai Dulak",
+   "team": "Fayetteville Marksmen",
+   "gp": 3,
+   "g": 0,
+   "a": 1,
    "pts": 1,
    "pm": 1,
    "pim": 0,
@@ -2341,7 +2341,7 @@
    "g": 0,
    "a": 1,
    "pts": 1,
-   "pm": -3,
+   "pm": -2,
    "pim": 17,
    "pp": 0,
    "shg": 0,
@@ -2388,6 +2388,32 @@
   },
   {
    "name": "Kyle Curtin",
+   "team": "Fayetteville Marksmen",
+   "gp": 6,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 0,
+   "pim": 2,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Parker Rutherford",
+   "team": "Fayetteville Marksmen",
+   "gp": 6,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 0,
+   "pim": 2,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "PD",
    "team": "Fayetteville Marksmen",
    "gp": 6,
    "g": 0,
@@ -2549,7 +2575,7 @@
    "g": 4,
    "a": 2,
    "pts": 6,
-   "pm": -1,
+   "pm": -2,
    "pim": 42,
    "pp": 2,
    "shg": 0,
@@ -2673,6 +2699,19 @@
    "gw": 0
   },
   {
+   "name": "Cole Reginato",
+   "team": "Huntsville Havoc",
+   "gp": 5,
+   "g": 0,
+   "a": 3,
+   "pts": 3,
+   "pm": 0,
+   "pim": 25,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "James Hardie",
    "team": "Huntsville Havoc",
    "gp": 3,
@@ -2694,19 +2733,6 @@
    "pts": 2,
    "pm": 0,
    "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Cole Reginato",
-   "team": "Huntsville Havoc",
-   "gp": 5,
-   "g": 0,
-   "a": 2,
-   "pts": 2,
-   "pm": -1,
-   "pim": 25,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -3901,7 +3927,7 @@
    "g": 7,
    "a": 8,
    "pts": 15,
-   "pm": 6,
+   "pm": 5,
    "pim": 10,
    "pp": 4,
    "shg": 1,
@@ -3953,7 +3979,7 @@
    "g": 6,
    "a": 5,
    "pts": 11,
-   "pm": 6,
+   "pm": 5,
    "pim": 7,
    "pp": 0,
    "shg": 0,
@@ -3966,7 +3992,7 @@
    "g": 2,
    "a": 9,
    "pts": 11,
-   "pm": -1,
+   "pm": -2,
    "pim": 0,
    "pp": 0,
    "shg": 0,
@@ -4031,7 +4057,7 @@
    "g": 1,
    "a": 4,
    "pts": 5,
-   "pm": 0,
+   "pm": -1,
    "pim": 10,
    "pp": 1,
    "shg": 0,
@@ -5561,6 +5587,34 @@
    "svpct": "0.927"
   },
   {
+   "name": "Parker Rutherford",
+   "team": "Fayetteville Marksmen",
+   "gp": 6,
+   "w": 3,
+   "l": 3,
+   "otl": 0,
+   "so": 0,
+   "ga": 16,
+   "sa": 156,
+   "svs": 140,
+   "gaa": "2.84",
+   "svpct": "0.897"
+  },
+  {
+   "name": "PD",
+   "team": "Fayetteville Marksmen",
+   "gp": 6,
+   "w": 3,
+   "l": 3,
+   "otl": 0,
+   "so": 0,
+   "ga": 16,
+   "sa": 156,
+   "svs": 140,
+   "gaa": "2.84",
+   "svpct": "0.897"
+  },
+  {
    "name": "Ryan Kenny",
    "team": "Fayetteville Marksmen",
    "gp": 1,
@@ -5907,7 +5961,7 @@
    },
    {
     "team": "BHM",
-    "pct": "19.3%"
+    "pct": "17.5%"
    },
    {
     "team": "EVV",
@@ -5956,6 +6010,10 @@
     "pct": "81.4%"
    },
    {
+    "team": "PEN",
+    "pct": "83.9%"
+   },
+   {
     "team": "ATH",
     "pct": "76.5%"
    },
@@ -5970,10 +6028,6 @@
    {
     "team": "MAC",
     "pct": "73.7%"
-   },
-   {
-    "team": "PEN",
-    "pct": "82.3%"
    },
    {
     "team": "FAY",
@@ -8333,7 +8387,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 31
+   "rows": 33
   },
   {
    "title": "(untitled)",
@@ -8353,7 +8407,7 @@
     "SOW",
     "SOL"
    ],
-   "rows": 5
+   "rows": 7
   },
   {
    "title": "Huntsville Havoc Statistics",
