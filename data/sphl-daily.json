@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-11T04:08:35.349Z",
+ "fetchedAt": "2026-12-12T03:57:05.608Z",
  "sourceUrl": "https://cluster.leaguestat.com/download.php?client_code=sphl&file_path=daily-report/daily-report.html",
- "generatedDate": "2026-12-10",
+ "generatedDate": "2026-12-11",
  "standings": [
   {
    "team": "Quad City",
@@ -1498,6 +1498,32 @@
    "pts": 1,
    "pm": -8,
    "pim": 4,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Antonio Baldassarre",
+   "team": "Birmingham Bulls",
+   "gp": 2,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 0,
+   "pim": 2,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "EVV",
+   "team": "Birmingham Bulls",
+   "gp": 2,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 0,
+   "pim": 2,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -8302,7 +8328,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 31
+   "rows": 33
   },
   {
    "title": "(untitled)",
