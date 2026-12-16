@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-15T08:16:41.834Z",
+ "fetchedAt": "2026-12-16T04:55:59.509Z",
  "sourceUrl": "https://cluster.leaguestat.com/download.php?client_code=sphl&file_path=daily-report/daily-report.html",
- "generatedDate": "2026-12-14",
+ "generatedDate": "2026-12-15",
  "standings": [
   {
    "team": "Quad City",
@@ -1666,7 +1666,7 @@
    "a": 9,
    "pts": 12,
    "pm": -10,
-   "pim": 34,
+   "pim": 29,
    "pp": 2,
    "shg": 0,
    "gw": 1
@@ -2369,6 +2369,32 @@
    "pts": 1,
    "pm": 0,
    "pim": 2,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Brody Tallman",
+   "team": "Fayetteville Marksmen",
+   "gp": 13,
+   "g": 1,
+   "a": 0,
+   "pts": 1,
+   "pm": -9,
+   "pim": 14,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "HSV",
+   "team": "Fayetteville Marksmen",
+   "gp": 13,
+   "g": 1,
+   "a": 0,
+   "pts": 1,
+   "pm": -9,
+   "pim": 14,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -3500,6 +3526,32 @@
    "pts": 3,
    "pm": -5,
    "pim": 5,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Cooper Board",
+   "team": "Macon Mayhem",
+   "gp": 10,
+   "g": 0,
+   "a": 3,
+   "pts": 3,
+   "pm": 1,
+   "pim": 6,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "PEO",
+   "team": "Macon Mayhem",
+   "gp": 10,
+   "g": 0,
+   "a": 3,
+   "pts": 3,
+   "pm": 1,
+   "pim": 6,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -6309,7 +6361,7 @@
    },
    {
     "team": "BHM",
-    "pct": "21.9%"
+    "pct": "22.2%"
    },
    {
     "team": "QC",
@@ -6367,7 +6419,7 @@
    },
    {
     "team": "EVV",
-    "pct": "79.3%"
+    "pct": "79.0%"
    },
    {
     "team": "PEN",
@@ -8728,7 +8780,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 34
+   "rows": 36
   },
   {
    "title": "(untitled)",
@@ -8848,7 +8900,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 36
+   "rows": 38
   },
   {
    "title": "(untitled)",
