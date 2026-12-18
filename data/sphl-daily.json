@@ -1,29 +1,40 @@
 {
- "fetchedAt": "2026-12-17T17:03:08.132Z",
+ "fetchedAt": "2026-12-18T16:36:52.057Z",
  "sourceUrl": "https://cluster.leaguestat.com/download.php?client_code=sphl&file_path=daily-report/daily-report.html",
- "generatedDate": "2026-12-17",
+ "generatedDate": "2026-12-18",
  "standings": [
   {
    "team": "Quad City",
-   "gp": 20,
+   "gp": 21,
    "w": 12,
-   "l": 2,
+   "l": 3,
    "otl": 5,
    "sol": 0,
    "pts": 43,
-   "gf": 63,
-   "ga": 39
+   "gf": 64,
+   "ga": 45
   },
   {
    "team": "Peoria",
-   "gp": 17,
-   "w": 11,
+   "gp": 18,
+   "w": 12,
    "l": 3,
    "otl": 1,
    "sol": 0,
-   "pts": 38,
-   "gf": 58,
-   "ga": 34
+   "pts": 41,
+   "gf": 64,
+   "ga": 35
+  },
+  {
+   "team": "Macon",
+   "gp": 22,
+   "w": 11,
+   "l": 10,
+   "otl": 0,
+   "sol": 0,
+   "pts": 35,
+   "gf": 62,
+   "ga": 64
   },
   {
    "team": "Knoxville",
@@ -46,17 +57,6 @@
    "pts": 33,
    "gf": 56,
    "ga": 53
-  },
-  {
-   "team": "Macon",
-   "gp": 21,
-   "w": 10,
-   "l": 10,
-   "otl": 0,
-   "sol": 0,
-   "pts": 32,
-   "gf": 60,
-   "ga": 63
   },
   {
    "team": "Fayetteville",
@@ -82,14 +82,14 @@
   },
   {
    "team": "Pee Dee",
-   "gp": 19,
+   "gp": 20,
    "w": 6,
-   "l": 8,
+   "l": 9,
    "otl": 1,
    "sol": 0,
    "pts": 27,
-   "gf": 44,
-   "ga": 48
+   "gf": 45,
+   "ga": 50
   },
   {
    "team": "Roanoke",
@@ -140,10 +140,62 @@
   {
    "name": "Khaden Henry",
    "team": "MAC",
-   "gp": 19,
+   "gp": 20,
    "g": 13,
-   "a": 7,
-   "pts": 20,
+   "a": 8,
+   "pts": 21,
+   "pm": 0,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Alec Baer",
+   "team": "PEO",
+   "gp": 18,
+   "g": 6,
+   "a": 13,
+   "pts": 19,
+   "pm": 0,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Leif Mattson",
+   "team": "QC",
+   "gp": 21,
+   "g": 5,
+   "a": 14,
+   "pts": 19,
+   "pm": 0,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Michael McChesney",
+   "team": "PEO",
+   "gp": 18,
+   "g": 13,
+   "a": 5,
+   "pts": 18,
+   "pm": 0,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Savva Smirnov",
+   "team": "MAC",
+   "gp": 22,
+   "g": 13,
+   "a": 5,
+   "pts": 18,
    "pm": 0,
    "pim": 0,
    "pp": 0,
@@ -166,49 +218,10 @@
   {
    "name": "Devin Sanders",
    "team": "QC",
-   "gp": 20,
+   "gp": 21,
    "g": 7,
    "a": 11,
    "pts": 18,
-   "pm": 0,
-   "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Leif Mattson",
-   "team": "QC",
-   "gp": 20,
-   "g": 5,
-   "a": 13,
-   "pts": 18,
-   "pm": 0,
-   "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Michael McChesney",
-   "team": "PEO",
-   "gp": 17,
-   "g": 12,
-   "a": 5,
-   "pts": 17,
-   "pm": 0,
-   "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Savva Smirnov",
-   "team": "MAC",
-   "gp": 21,
-   "g": 12,
-   "a": 5,
-   "pts": 17,
    "pm": 0,
    "pim": 0,
    "pp": 0,
@@ -231,7 +244,7 @@
   {
    "name": "Mike Gelatt",
    "team": "PEO",
-   "gp": 16,
+   "gp": 17,
    "g": 8,
    "a": 9,
    "pts": 17,
@@ -244,7 +257,7 @@
   {
    "name": "Tommy Tsicos",
    "team": "QC",
-   "gp": 19,
+   "gp": 20,
    "g": 8,
    "a": 9,
    "pts": 17,
@@ -283,7 +296,7 @@
   {
    "name": "Brandon Stojcevski",
    "team": "MAC",
-   "gp": 21,
+   "gp": 22,
    "g": 5,
    "a": 12,
    "pts": 17,
@@ -296,7 +309,7 @@
   {
    "name": "Michael Herrera",
    "team": "MAC",
-   "gp": 21,
+   "gp": 22,
    "g": 3,
    "a": 14,
    "pts": 17,
@@ -338,19 +351,6 @@
    "gp": 17,
    "g": 7,
    "a": 9,
-   "pts": 16,
-   "pm": 0,
-   "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Alec Baer",
-   "team": "PEO",
-   "gp": 17,
-   "g": 4,
-   "a": 12,
    "pts": 16,
    "pm": 0,
    "pim": 0,
@@ -424,6 +424,19 @@
    "gw": 0
   },
   {
+   "name": "Matt Carlson",
+   "team": "MAC",
+   "gp": 22,
+   "g": 5,
+   "a": 9,
+   "pts": 14,
+   "pm": 0,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "Austin D'Orazio",
    "team": "FAY",
    "gp": 14,
@@ -450,11 +463,11 @@
    "gw": 0
   },
   {
-   "name": "Payton Schaly",
-   "team": "FAY",
-   "gp": 13,
-   "g": 7,
-   "a": 6,
+   "name": "Charlie Belanger",
+   "team": "QC",
+   "gp": 21,
+   "g": 9,
+   "a": 4,
    "pts": 13,
    "pm": 0,
    "pim": 0,
@@ -463,11 +476,11 @@
    "gw": 0
   },
   {
-   "name": "Matt Carlson",
-   "team": "MAC",
-   "gp": 21,
-   "g": 5,
-   "a": 8,
+   "name": "Payton Schaly",
+   "team": "FAY",
+   "gp": 13,
+   "g": 7,
+   "a": 6,
    "pts": 13,
    "pm": 0,
    "pim": 0,
@@ -482,19 +495,6 @@
    "g": 4,
    "a": 9,
    "pts": 13,
-   "pm": 0,
-   "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Charlie Belanger",
-   "team": "QC",
-   "gp": 20,
-   "g": 8,
-   "a": 4,
-   "pts": 12,
    "pm": 0,
    "pim": 0,
    "pp": 0,
@@ -543,7 +543,7 @@
   {
    "name": "Nikola Murgic",
    "team": "MAC",
-   "gp": 21,
+   "gp": 22,
    "g": 1,
    "a": 11,
    "pts": 12,
@@ -556,7 +556,7 @@
   {
    "name": "Colin Callanan",
    "team": "PD",
-   "gp": 19,
+   "gp": 20,
    "g": 7,
    "a": 4,
    "pts": 11,
@@ -632,12 +632,12 @@
    "gw": 0
   },
   {
-   "name": "Trevor LeDonne",
-   "team": "EVV",
-   "gp": 18,
-   "g": 3,
-   "a": 9,
-   "pts": 12,
+   "name": "Alexander Kovalev",
+   "team": "QC",
+   "gp": 21,
+   "g": 2,
+   "a": 11,
+   "pts": 13,
    "pm": 0,
    "pim": 0,
    "pp": 0,
@@ -645,11 +645,11 @@
    "gw": 0
   },
   {
-   "name": "Alexander Kovalev",
-   "team": "QC",
-   "gp": 20,
-   "g": 2,
-   "a": 10,
+   "name": "Trevor LeDonne",
+   "team": "EVV",
+   "gp": 18,
+   "g": 3,
+   "a": 9,
    "pts": 12,
    "pm": 0,
    "pim": 0,
@@ -689,6 +689,19 @@
    "gp": 19,
    "g": 1,
    "a": 9,
+   "pts": 10,
+   "pm": 0,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Kylar Fenton",
+   "team": "PEO",
+   "gp": 18,
+   "g": 0,
+   "a": 10,
    "pts": 10,
    "pm": 0,
    "pim": 0,
@@ -762,11 +775,11 @@
    "gw": 0
   },
   {
-   "name": "Kylar Fenton",
+   "name": "Gunner Moore",
    "team": "PEO",
-   "gp": 17,
-   "g": 0,
-   "a": 8,
+   "gp": 18,
+   "g": 1,
+   "a": 7,
    "pts": 8,
    "pm": 0,
    "pim": 0,
@@ -3338,12 +3351,12 @@
   {
    "name": "Khaden Henry",
    "team": "Macon Mayhem",
-   "gp": 19,
+   "gp": 20,
    "g": 13,
-   "a": 7,
-   "pts": 20,
-   "pm": -2,
-   "pim": 4,
+   "a": 8,
+   "pts": 21,
+   "pm": -1,
+   "pim": 6,
    "pp": 2,
    "shg": 0,
    "gw": 1
@@ -3351,12 +3364,12 @@
   {
    "name": "Savva Smirnov",
    "team": "Macon Mayhem",
-   "gp": 21,
-   "g": 12,
+   "gp": 22,
+   "g": 13,
    "a": 5,
-   "pts": 17,
-   "pm": 0,
-   "pim": 19,
+   "pts": 18,
+   "pm": 1,
+   "pim": 21,
    "pp": 5,
    "shg": 0,
    "gw": 0
@@ -3364,7 +3377,7 @@
   {
    "name": "Brandon Stojcevski",
    "team": "Macon Mayhem",
-   "gp": 21,
+   "gp": 22,
    "g": 5,
    "a": 12,
    "pts": 17,
@@ -3377,15 +3390,28 @@
   {
    "name": "Michael Herrera",
    "team": "Macon Mayhem",
-   "gp": 21,
+   "gp": 22,
    "g": 3,
    "a": 14,
    "pts": 17,
    "pm": 1,
-   "pim": 13,
+   "pim": 27,
    "pp": 1,
    "shg": 0,
    "gw": 0
+  },
+  {
+   "name": "Matt Carlson",
+   "team": "Macon Mayhem",
+   "gp": 22,
+   "g": 5,
+   "a": 9,
+   "pts": 14,
+   "pm": -4,
+   "pim": 8,
+   "pp": 1,
+   "shg": 0,
+   "gw": 1
   },
   {
    "name": "Philippe Caron",
@@ -3401,26 +3427,13 @@
    "gw": 2
   },
   {
-   "name": "Matt Carlson",
-   "team": "Macon Mayhem",
-   "gp": 21,
-   "g": 5,
-   "a": 8,
-   "pts": 13,
-   "pm": -5,
-   "pim": 8,
-   "pp": 1,
-   "shg": 0,
-   "gw": 1
-  },
-  {
    "name": "Artem Pugachev",
    "team": "Macon Mayhem",
-   "gp": 18,
+   "gp": 19,
    "g": 4,
-   "a": 9,
-   "pts": 13,
-   "pm": 4,
+   "a": 10,
+   "pts": 14,
+   "pm": 5,
    "pim": 0,
    "pp": 0,
    "shg": 1,
@@ -3429,11 +3442,11 @@
   {
    "name": "Nikola Murgic",
    "team": "Macon Mayhem",
-   "gp": 21,
+   "gp": 22,
    "g": 1,
    "a": 11,
    "pts": 12,
-   "pm": -2,
+   "pm": -1,
    "pim": 0,
    "pp": 1,
    "shg": 0,
@@ -3442,15 +3455,28 @@
   {
    "name": "Mason Hoehn",
    "team": "Macon Mayhem",
-   "gp": 18,
+   "gp": 19,
    "g": 4,
    "a": 5,
    "pts": 9,
-   "pm": 0,
+   "pm": -1,
    "pim": 12,
    "pp": 1,
    "shg": 0,
    "gw": 0
+  },
+  {
+   "name": "Grayden Gottschalk",
+   "team": "Macon Mayhem",
+   "gp": 22,
+   "g": 4,
+   "a": 2,
+   "pts": 6,
+   "pm": -1,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 3
   },
   {
    "name": "Cory Liu",
@@ -3464,19 +3490,6 @@
    "pp": 0,
    "shg": 0,
    "gw": 0
-  },
-  {
-   "name": "Grayden Gottschalk",
-   "team": "Macon Mayhem",
-   "gp": 21,
-   "g": 3,
-   "a": 2,
-   "pts": 5,
-   "pm": -2,
-   "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 2
   },
   {
    "name": "Michael Krupinski",
@@ -3494,12 +3507,12 @@
   {
    "name": "Domenic Della Civita",
    "team": "Macon Mayhem",
-   "gp": 13,
+   "gp": 14,
    "g": 1,
    "a": 4,
    "pts": 5,
-   "pm": 7,
-   "pim": 31,
+   "pm": 6,
+   "pim": 46,
    "pp": 0,
    "shg": 0,
    "gw": 1
@@ -3507,11 +3520,11 @@
   {
    "name": "Bohdan Zinchenko",
    "team": "Macon Mayhem",
-   "gp": 20,
+   "gp": 21,
    "g": 2,
    "a": 1,
    "pts": 3,
-   "pm": 1,
+   "pm": 0,
    "pim": 4,
    "pp": 0,
    "shg": 0,
@@ -3520,12 +3533,12 @@
   {
    "name": "Jayden Price",
    "team": "Macon Mayhem",
-   "gp": 16,
+   "gp": 17,
    "g": 1,
    "a": 2,
    "pts": 3,
    "pm": -6,
-   "pim": 5,
+   "pim": 17,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -3533,11 +3546,11 @@
   {
    "name": "Cooper Board",
    "team": "Macon Mayhem",
-   "gp": 10,
+   "gp": 11,
    "g": 0,
    "a": 3,
    "pts": 3,
-   "pm": 1,
+   "pm": 2,
    "pim": 6,
    "pp": 0,
    "shg": 0,
@@ -3557,13 +3570,26 @@
    "gw": 0
   },
   {
+   "name": "MAC",
+   "team": "Macon Mayhem",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 1,
+   "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "Parker Allison",
    "team": "Macon Mayhem",
-   "gp": 21,
+   "gp": 22,
    "g": 0,
    "a": 3,
    "pts": 3,
-   "pm": 0,
+   "pm": 1,
    "pim": 12,
    "pp": 0,
    "shg": 0,
@@ -3591,19 +3617,6 @@
    "pts": 1,
    "pm": -8,
    "pim": 15,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "MAC",
-   "team": "Macon Mayhem",
-   "gp": 2,
-   "g": 0,
-   "a": 1,
-   "pts": 1,
-   "pm": -2,
-   "pim": 0,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -3663,7 +3676,7 @@
   {
    "name": "Josh Boyko",
    "team": "Macon Mayhem",
-   "gp": 14,
+   "gp": 15,
    "g": 0,
    "a": 1,
    "pts": 1,
@@ -3689,24 +3702,11 @@
   {
    "name": "Hayden Ford",
    "team": "Macon Mayhem",
-   "gp": 2,
+   "gp": 3,
    "g": 0,
    "a": 0,
    "pts": 0,
    "pm": 1,
-   "pim": 2,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Nolan Sargent",
-   "team": "Macon Mayhem",
-   "gp": 2,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pm": 2,
    "pim": 2,
    "pp": 0,
    "shg": 0,
@@ -3721,6 +3721,19 @@
    "pts": 0,
    "pm": -3,
    "pim": 0,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Nolan Sargent",
+   "team": "Macon Mayhem",
+   "gp": 3,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 3,
+   "pim": 2,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -3741,12 +3754,12 @@
   {
    "name": "AJ Schlepp",
    "team": "Macon Mayhem",
-   "gp": 5,
+   "gp": 6,
    "g": 0,
    "a": 0,
    "pts": 0,
-   "pm": -1,
-   "pim": 9,
+   "pm": -2,
+   "pim": 11,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -3778,9 +3791,22 @@
    "gw": 0
   },
   {
+   "name": "Joachim Engesveen",
+   "team": "Pee Dee IceCats",
+   "gp": 20,
+   "g": 3,
+   "a": 10,
+   "pts": 13,
+   "pm": 1,
+   "pim": 10,
+   "pp": 1,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "German Shaporev",
    "team": "Pee Dee IceCats",
-   "gp": 19,
+   "gp": 20,
    "g": 5,
    "a": 7,
    "pts": 12,
@@ -3791,27 +3817,27 @@
    "gw": 1
   },
   {
-   "name": "Joachim Engesveen",
-   "team": "Pee Dee IceCats",
-   "gp": 19,
-   "g": 3,
-   "a": 9,
-   "pts": 12,
-   "pm": 1,
-   "pim": 10,
-   "pp": 1,
-   "shg": 0,
-   "gw": 0
-  },
-  {
-   "name": "Colin Callanan",
+   "name": "Eimantas Noreika",
    "team": "Pee Dee IceCats",
    "gp": 19,
    "g": 7,
    "a": 4,
    "pts": 11,
-   "pm": 2,
-   "pim": 12,
+   "pm": 6,
+   "pim": 21,
+   "pp": 1,
+   "shg": 0,
+   "gw": 1
+  },
+  {
+   "name": "Colin Callanan",
+   "team": "Pee Dee IceCats",
+   "gp": 20,
+   "g": 7,
+   "a": 4,
+   "pts": 11,
+   "pm": 0,
+   "pim": 14,
    "pp": 1,
    "shg": 1,
    "gw": 4
@@ -3819,38 +3845,25 @@
   {
    "name": "Danil Federov",
    "team": "Pee Dee IceCats",
-   "gp": 17,
+   "gp": 18,
    "g": 4,
    "a": 7,
    "pts": 11,
-   "pm": 1,
+   "pm": 0,
    "pim": 49,
    "pp": 0,
    "shg": 0,
    "gw": 1
   },
   {
-   "name": "Eimantas Noreika",
-   "team": "Pee Dee IceCats",
-   "gp": 18,
-   "g": 6,
-   "a": 4,
-   "pts": 10,
-   "pm": 5,
-   "pim": 21,
-   "pp": 1,
-   "shg": 0,
-   "gw": 1
-  },
-  {
    "name": "Tyrone Bronte",
    "team": "Pee Dee IceCats",
-   "gp": 19,
+   "gp": 20,
    "g": 4,
    "a": 6,
    "pts": 10,
    "pm": -5,
-   "pim": 9,
+   "pim": 21,
    "pp": 1,
    "shg": 0,
    "gw": 0
@@ -3858,11 +3871,11 @@
   {
    "name": "Jonathan Hafsmoe",
    "team": "Pee Dee IceCats",
-   "gp": 19,
+   "gp": 20,
    "g": 6,
-   "a": 2,
-   "pts": 8,
-   "pm": 5,
+   "a": 3,
+   "pts": 9,
+   "pm": 6,
    "pim": 6,
    "pp": 1,
    "shg": 0,
@@ -3871,11 +3884,11 @@
   {
    "name": "Denis Zaichyk",
    "team": "Pee Dee IceCats",
-   "gp": 19,
+   "gp": 20,
    "g": 2,
    "a": 6,
    "pts": 8,
-   "pm": 2,
+   "pm": 1,
    "pim": 6,
    "pp": 0,
    "shg": 0,
@@ -3884,12 +3897,12 @@
   {
    "name": "Vadim Frolov",
    "team": "Pee Dee IceCats",
-   "gp": 19,
+   "gp": 20,
    "g": 2,
    "a": 5,
    "pts": 7,
    "pm": 0,
-   "pim": 42,
+   "pim": 59,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -3897,12 +3910,12 @@
   {
    "name": "Kadyn Fennell",
    "team": "Pee Dee IceCats",
-   "gp": 19,
+   "gp": 20,
    "g": 2,
    "a": 4,
    "pts": 6,
    "pm": 2,
-   "pim": 43,
+   "pim": 55,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -3962,11 +3975,11 @@
   {
    "name": "Evan Beers",
    "team": "Pee Dee IceCats",
-   "gp": 14,
+   "gp": 15,
    "g": 1,
    "a": 3,
    "pts": 4,
-   "pm": 2,
+   "pm": 1,
    "pim": 7,
    "pp": 0,
    "shg": 0,
@@ -3975,7 +3988,7 @@
   {
    "name": "Filip Hlavac",
    "team": "Pee Dee IceCats",
-   "gp": 19,
+   "gp": 20,
    "g": 1,
    "a": 2,
    "pts": 3,
@@ -4014,11 +4027,11 @@
   {
    "name": "Noe Perez",
    "team": "Pee Dee IceCats",
-   "gp": 19,
+   "gp": 20,
    "g": 0,
    "a": 2,
    "pts": 2,
-   "pm": -4,
+   "pm": -5,
    "pim": 10,
    "pp": 0,
    "shg": 0,
@@ -4040,12 +4053,25 @@
   {
    "name": "Rasmus Asp",
    "team": "Pee Dee IceCats",
-   "gp": 14,
+   "gp": 15,
    "g": 0,
    "a": 1,
    "pts": 1,
-   "pm": 8,
+   "pm": 7,
    "pim": 32,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Max Macchioni",
+   "team": "Pee Dee IceCats",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 0,
+   "pim": 0,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -4079,7 +4105,7 @@
   {
    "name": "Brandon Della Paolera",
    "team": "Pee Dee IceCats",
-   "gp": 4,
+   "gp": 5,
    "g": 0,
    "a": 0,
    "pts": 0,
@@ -4116,19 +4142,6 @@
    "gw": 0
   },
   {
-   "name": "Daniil Bryzgalov",
-   "team": "Pee Dee IceCats",
-   "gp": 6,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pm": 0,
-   "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
    "name": "Parker Rutherford",
    "team": "Pee Dee IceCats",
    "gp": 6,
@@ -4137,6 +4150,19 @@
    "pts": 0,
    "pm": 0,
    "pim": 2,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Daniil Bryzgalov",
+   "team": "Pee Dee IceCats",
+   "gp": 7,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 0,
+   "pim": 0,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -4480,13 +4506,26 @@
    "gw": 0
   },
   {
+   "name": "Alec Baer",
+   "team": "Peoria Rivermen",
+   "gp": 18,
+   "g": 6,
+   "a": 13,
+   "pts": 19,
+   "pm": 12,
+   "pim": 7,
+   "pp": 0,
+   "shg": 0,
+   "gw": 2
+  },
+  {
    "name": "Michael McChesney",
    "team": "Peoria Rivermen",
-   "gp": 17,
-   "g": 12,
+   "gp": 18,
+   "g": 13,
    "a": 5,
-   "pts": 17,
-   "pm": 13,
+   "pts": 18,
+   "pm": 15,
    "pim": 8,
    "pp": 4,
    "shg": 1,
@@ -4495,28 +4534,15 @@
   {
    "name": "Mike Gelatt",
    "team": "Peoria Rivermen",
-   "gp": 16,
+   "gp": 17,
    "g": 8,
    "a": 9,
    "pts": 17,
    "pm": 12,
-   "pim": 25,
+   "pim": 27,
    "pp": 0,
    "shg": 0,
    "gw": 3
-  },
-  {
-   "name": "Alec Baer",
-   "team": "Peoria Rivermen",
-   "gp": 17,
-   "g": 4,
-   "a": 12,
-   "pts": 16,
-   "pm": 9,
-   "pim": 7,
-   "pp": 0,
-   "shg": 0,
-   "gw": 1
   },
   {
    "name": "Will Redick",
@@ -4545,40 +4571,53 @@
    "gw": 1
   },
   {
-   "name": "Connor Szmul",
+   "name": "Kylar Fenton",
    "team": "Peoria Rivermen",
-   "gp": 17,
-   "g": 3,
-   "a": 5,
-   "pts": 8,
-   "pm": 7,
-   "pim": 2,
-   "pp": 2,
+   "gp": 18,
+   "g": 0,
+   "a": 10,
+   "pts": 10,
+   "pm": 5,
+   "pim": 40,
+   "pp": 0,
    "shg": 0,
    "gw": 0
   },
   {
-   "name": "Kylar Fenton",
+   "name": "TJ Koufis",
    "team": "Peoria Rivermen",
-   "gp": 17,
-   "g": 0,
-   "a": 8,
-   "pts": 8,
-   "pm": 2,
-   "pim": 38,
+   "gp": 18,
+   "g": 5,
+   "a": 4,
+   "pts": 9,
+   "pm": 7,
+   "pim": 10,
    "pp": 0,
+   "shg": 0,
+   "gw": 2
+  },
+  {
+   "name": "Connor Szmul",
+   "team": "Peoria Rivermen",
+   "gp": 18,
+   "g": 4,
+   "a": 5,
+   "pts": 9,
+   "pm": 9,
+   "pim": 2,
+   "pp": 3,
    "shg": 0,
    "gw": 0
   },
   {
    "name": "Everett Pietila",
    "team": "Peoria Rivermen",
-   "gp": 16,
-   "g": 5,
+   "gp": 17,
+   "g": 6,
    "a": 2,
-   "pts": 7,
-   "pm": -2,
-   "pim": 6,
+   "pts": 8,
+   "pm": 0,
+   "pim": 8,
    "pp": 2,
    "shg": 0,
    "gw": 0
@@ -4586,50 +4625,24 @@
   {
    "name": "Gunner Moore",
    "team": "Peoria Rivermen",
-   "gp": 17,
+   "gp": 18,
    "g": 1,
-   "a": 6,
-   "pts": 7,
-   "pm": 12,
+   "a": 7,
+   "pts": 8,
+   "pm": 14,
    "pim": 6,
    "pp": 0,
    "shg": 0,
    "gw": 1
   },
   {
-   "name": "Carson Riddle",
-   "team": "Peoria Rivermen",
-   "gp": 13,
-   "g": 4,
-   "a": 2,
-   "pts": 6,
-   "pm": 2,
-   "pim": 8,
-   "pp": 2,
-   "shg": 0,
-   "gw": 1
-  },
-  {
-   "name": "TJ Koufis",
-   "team": "Peoria Rivermen",
-   "gp": 17,
-   "g": 4,
-   "a": 2,
-   "pts": 6,
-   "pm": 4,
-   "pim": 10,
-   "pp": 0,
-   "shg": 0,
-   "gw": 2
-  },
-  {
    "name": "Hassan Akl",
    "team": "Peoria Rivermen",
-   "gp": 13,
+   "gp": 14,
    "g": 3,
-   "a": 3,
-   "pts": 6,
-   "pm": 4,
+   "a": 4,
+   "pts": 7,
+   "pm": 6,
    "pim": 0,
    "pp": 0,
    "shg": 0,
@@ -4651,28 +4664,41 @@
   {
    "name": "PEO",
    "team": "Peoria Rivermen",
-   "gp": 4,
+   "gp": 5,
    "g": 1,
-   "a": 1,
-   "pts": 2,
-   "pm": 2,
+   "a": 2,
+   "pts": 3,
+   "pm": 4,
    "pim": 0,
    "pp": 0,
    "shg": 0,
    "gw": 0
   },
   {
-   "name": "Braydon Barker",
+   "name": "Michael Ferrandino",
    "team": "Peoria Rivermen",
-   "gp": 17,
-   "g": 2,
-   "a": 4,
-   "pts": 6,
-   "pm": 4,
-   "pim": 34,
+   "gp": 11,
+   "g": 0,
+   "a": 7,
+   "pts": 7,
+   "pm": 6,
+   "pim": 0,
    "pp": 0,
    "shg": 0,
    "gw": 0
+  },
+  {
+   "name": "Carson Riddle",
+   "team": "Peoria Rivermen",
+   "gp": 14,
+   "g": 4,
+   "a": 2,
+   "pts": 6,
+   "pm": 2,
+   "pim": 8,
+   "pp": 2,
+   "shg": 0,
+   "gw": 1
   },
   {
    "name": "Carter Poulin",
@@ -4701,6 +4727,19 @@
    "gw": 0
   },
   {
+   "name": "Braydon Barker",
+   "team": "Peoria Rivermen",
+   "gp": 18,
+   "g": 2,
+   "a": 4,
+   "pts": 6,
+   "pm": 6,
+   "pim": 34,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "Carson Jones",
    "team": "Peoria Rivermen",
    "gp": 9,
@@ -4714,19 +4753,6 @@
    "gw": 0
   },
   {
-   "name": "Michael Ferrandino",
-   "team": "Peoria Rivermen",
-   "gp": 10,
-   "g": 0,
-   "a": 5,
-   "pts": 5,
-   "pm": 4,
-   "pim": 0,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
    "name": "Cooper Board",
    "team": "Peoria Rivermen",
    "gp": 10,
@@ -4735,6 +4761,19 @@
    "pts": 3,
    "pm": 1,
    "pim": 6,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "Brendan Boyce",
+   "team": "Peoria Rivermen",
+   "gp": 13,
+   "g": 0,
+   "a": 3,
+   "pts": 3,
+   "pm": 8,
+   "pim": 13,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -4753,26 +4792,13 @@
    "gw": 0
   },
   {
-   "name": "Brendan Boyce",
-   "team": "Peoria Rivermen",
-   "gp": 12,
-   "g": 0,
-   "a": 2,
-   "pts": 2,
-   "pm": 7,
-   "pim": 11,
-   "pp": 0,
-   "shg": 0,
-   "gw": 0
-  },
-  {
    "name": "Corey Cunningham",
    "team": "Peoria Rivermen",
-   "gp": 19,
+   "gp": 20,
    "g": 0,
    "a": 2,
    "pts": 2,
-   "pm": 1,
+   "pm": 2,
    "pim": 6,
    "pp": 0,
    "shg": 0,
@@ -4820,7 +4846,7 @@
   {
    "name": "Lordanthony Grissom",
    "team": "Peoria Rivermen",
-   "gp": 2,
+   "gp": 3,
    "g": 0,
    "a": 0,
    "pts": 0,
@@ -4872,12 +4898,12 @@
   {
    "name": "Alfred Rotiroti",
    "team": "Peoria Rivermen",
-   "gp": 10,
+   "gp": 11,
    "g": 0,
    "a": 0,
    "pts": 0,
-   "pm": 2,
-   "pim": 34,
+   "pm": 3,
+   "pim": 36,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -4885,7 +4911,7 @@
   {
    "name": "Nick Latinovich",
    "team": "Peoria Rivermen",
-   "gp": 12,
+   "gp": 13,
    "g": 0,
    "a": 0,
    "pts": 0,
@@ -4896,39 +4922,39 @@
    "gw": 0
   },
   {
-   "name": "Devin Sanders",
-   "team": "Quad City Storm",
-   "gp": 20,
-   "g": 7,
-   "a": 11,
-   "pts": 18,
-   "pm": 15,
-   "pim": 16,
-   "pp": 1,
-   "shg": 2,
-   "gw": 2
-  },
-  {
    "name": "Leif Mattson",
    "team": "Quad City Storm",
-   "gp": 20,
+   "gp": 21,
    "g": 5,
-   "a": 13,
-   "pts": 18,
-   "pm": 11,
+   "a": 14,
+   "pts": 19,
+   "pm": 10,
    "pim": 10,
    "pp": 2,
    "shg": 1,
    "gw": 2
   },
   {
+   "name": "Devin Sanders",
+   "team": "Quad City Storm",
+   "gp": 21,
+   "g": 7,
+   "a": 11,
+   "pts": 18,
+   "pm": 14,
+   "pim": 16,
+   "pp": 1,
+   "shg": 2,
+   "gw": 2
+  },
+  {
    "name": "Tommy Tsicos",
    "team": "Quad City Storm",
-   "gp": 19,
+   "gp": 20,
    "g": 8,
    "a": 9,
    "pts": 17,
-   "pm": 8,
+   "pm": 6,
    "pim": 28,
    "pp": 1,
    "shg": 0,
@@ -4937,25 +4963,25 @@
   {
    "name": "Charlie Belanger",
    "team": "Quad City Storm",
-   "gp": 20,
-   "g": 8,
+   "gp": 21,
+   "g": 9,
    "a": 4,
-   "pts": 12,
-   "pm": 2,
+   "pts": 13,
+   "pm": 1,
    "pim": 8,
-   "pp": 2,
+   "pp": 3,
    "shg": 0,
    "gw": 3
   },
   {
    "name": "Alexander Kovalev",
    "team": "Quad City Storm",
-   "gp": 20,
+   "gp": 21,
    "g": 2,
-   "a": 10,
-   "pts": 12,
-   "pm": 2,
-   "pim": 16,
+   "a": 11,
+   "pts": 13,
+   "pm": 1,
+   "pim": 18,
    "pp": 2,
    "shg": 0,
    "gw": 1
@@ -4976,11 +5002,11 @@
   {
    "name": "Stefan Diezi",
    "team": "Quad City Storm",
-   "gp": 18,
+   "gp": 19,
    "g": 6,
    "a": 3,
    "pts": 9,
-   "pm": 7,
+   "pm": 6,
    "pim": 16,
    "pp": 0,
    "shg": 0,
@@ -4989,12 +5015,12 @@
   {
    "name": "Eelis Laaksonen",
    "team": "Quad City Storm",
-   "gp": 20,
+   "gp": 21,
    "g": 3,
    "a": 6,
    "pts": 9,
-   "pm": 9,
-   "pim": 12,
+   "pm": 6,
+   "pim": 14,
    "pp": 0,
    "shg": 1,
    "gw": 1
@@ -5002,11 +5028,11 @@
   {
    "name": "Stepan Steshenko",
    "team": "Quad City Storm",
-   "gp": 14,
+   "gp": 15,
    "g": 5,
    "a": 2,
    "pts": 7,
-   "pm": 3,
+   "pm": 2,
    "pim": 4,
    "pp": 1,
    "shg": 0,
@@ -5015,11 +5041,11 @@
   {
    "name": "Jack Lee",
    "team": "Quad City Storm",
-   "gp": 15,
+   "gp": 16,
    "g": 3,
    "a": 4,
    "pts": 7,
-   "pm": 3,
+   "pm": 2,
    "pim": 0,
    "pp": 1,
    "shg": 0,
@@ -5028,11 +5054,11 @@
   {
    "name": "Jake Goldowski",
    "team": "Quad City Storm",
-   "gp": 20,
+   "gp": 21,
    "g": 1,
    "a": 6,
    "pts": 7,
-   "pm": 4,
+   "pm": 1,
    "pim": 2,
    "pp": 0,
    "shg": 1,
@@ -5041,11 +5067,11 @@
   {
    "name": "Jay Buchholz",
    "team": "Quad City Storm",
-   "gp": 20,
+   "gp": 21,
    "g": 5,
    "a": 1,
    "pts": 6,
-   "pm": -4,
+   "pm": -5,
    "pim": 9,
    "pp": 1,
    "shg": 0,
@@ -5054,11 +5080,11 @@
   {
    "name": "Nathan Berke",
    "team": "Quad City Storm",
-   "gp": 15,
+   "gp": 16,
    "g": 2,
    "a": 3,
    "pts": 5,
-   "pm": 5,
+   "pm": 4,
    "pim": 22,
    "pp": 0,
    "shg": 0,
@@ -5067,11 +5093,11 @@
   {
    "name": "Hlib Varava",
    "team": "Quad City Storm",
-   "gp": 20,
+   "gp": 21,
    "g": 0,
    "a": 5,
    "pts": 5,
-   "pm": 15,
+   "pm": 14,
    "pim": 50,
    "pp": 0,
    "shg": 0,
@@ -5093,11 +5119,11 @@
   {
    "name": "Tim Gould",
    "team": "Quad City Storm",
-   "gp": 19,
+   "gp": 20,
    "g": 2,
    "a": 2,
    "pts": 4,
-   "pm": 6,
+   "pm": 5,
    "pim": 10,
    "pp": 0,
    "shg": 0,
@@ -5119,11 +5145,11 @@
   {
    "name": "QC",
    "team": "Quad City Storm",
-   "gp": 14,
+   "gp": 15,
    "g": 2,
    "a": 2,
    "pts": 4,
-   "pm": 6,
+   "pm": 5,
    "pim": 8,
    "pp": 0,
    "shg": 0,
@@ -5145,12 +5171,12 @@
   {
    "name": "Max Hartwell",
    "team": "Quad City Storm",
-   "gp": 14,
+   "gp": 15,
    "g": 2,
    "a": 1,
    "pts": 3,
-   "pm": 3,
-   "pim": 40,
+   "pm": 1,
+   "pim": 42,
    "pp": 0,
    "shg": 0,
    "gw": 0
@@ -5171,11 +5197,11 @@
   {
    "name": "Adam Zimmerman",
    "team": "Quad City Storm",
-   "gp": 16,
+   "gp": 17,
    "g": 0,
    "a": 1,
    "pts": 1,
-   "pm": 2,
+   "pm": 0,
    "pim": 34,
    "pp": 0,
    "shg": 0,
@@ -5184,11 +5210,11 @@
   {
    "name": "Yegor Plitin",
    "team": "Quad City Storm",
-   "gp": 1,
+   "gp": 2,
    "g": 0,
    "a": 0,
    "pts": 0,
-   "pm": 0,
+   "pm": -2,
    "pim": 0,
    "pp": 0,
    "shg": 0,
@@ -5210,7 +5236,7 @@
   {
    "name": "Logan Flodell",
    "team": "Quad City Storm",
-   "gp": 9,
+   "gp": 10,
    "g": 0,
    "a": 0,
    "pts": 0,
@@ -5223,7 +5249,7 @@
   {
    "name": "Andrei Filonenko",
    "team": "Quad City Storm",
-   "gp": 11,
+   "gp": 12,
    "g": 0,
    "a": 0,
    "pts": 0,
@@ -6067,16 +6093,16 @@
   {
    "name": "Josh Boyko",
    "team": "Macon Mayhem",
-   "gp": 14,
-   "w": 7,
+   "gp": 15,
+   "w": 8,
    "l": 6,
    "otl": 0,
    "so": 0,
-   "ga": 30,
-   "sa": 452,
-   "svs": 422,
-   "gaa": "2.24",
-   "svpct": "0.934"
+   "ga": 31,
+   "sa": 488,
+   "svs": 457,
+   "gaa": "2.15",
+   "svpct": "0.936"
   },
   {
    "name": "Dominic Basse",
@@ -6091,6 +6117,20 @@
    "svs": 221,
    "gaa": "3.76",
    "svpct": "0.888"
+  },
+  {
+   "name": "Max Macchioni",
+   "team": "Pee Dee IceCats",
+   "gp": 1,
+   "w": 0,
+   "l": 0,
+   "otl": 0,
+   "so": 0,
+   "ga": 0,
+   "sa": 14,
+   "svs": 14,
+   "gaa": "0.00",
+   "svpct": "1.000"
   },
   {
    "name": "Ty Taylor",
@@ -6109,16 +6149,16 @@
   {
    "name": "Daniil Bryzgalov",
    "team": "Pee Dee IceCats",
-   "gp": 6,
+   "gp": 7,
    "w": 4,
-   "l": 2,
+   "l": 3,
    "otl": 0,
    "so": 0,
-   "ga": 12,
-   "sa": 175,
-   "svs": 163,
-   "gaa": "1.98",
-   "svpct": "0.931"
+   "ga": 14,
+   "sa": 184,
+   "svs": 170,
+   "gaa": "2.14",
+   "svpct": "0.924"
   },
   {
    "name": "Sebastian Woods",
@@ -6193,15 +6233,15 @@
   {
    "name": "Nick Latinovich",
    "team": "Peoria Rivermen",
-   "gp": 12,
-   "w": 10,
+   "gp": 13,
+   "w": 11,
    "l": 2,
    "otl": 0,
    "so": 0,
-   "ga": 23,
-   "sa": 336,
-   "svs": 313,
-   "gaa": "1.93",
+   "ga": 24,
+   "sa": 353,
+   "svs": 329,
+   "gaa": "1.86",
    "svpct": "0.932"
   },
   {
@@ -6221,30 +6261,30 @@
   {
    "name": "Logan Flodell",
    "team": "Quad City Storm",
-   "gp": 9,
+   "gp": 10,
    "w": 5,
    "l": 2,
    "otl": 1,
    "so": 0,
-   "ga": 15,
-   "sa": 256,
-   "svs": 241,
-   "gaa": "1.62",
-   "svpct": "0.941"
+   "ga": 18,
+   "sa": 274,
+   "svs": 256,
+   "gaa": "1.82",
+   "svpct": "0.934"
   },
   {
    "name": "Andrei Filonenko",
    "team": "Quad City Storm",
-   "gp": 11,
+   "gp": 12,
    "w": 8,
-   "l": 0,
+   "l": 1,
    "otl": 1,
    "so": 2,
-   "ga": 21,
-   "sa": 343,
-   "svs": 322,
-   "gaa": "1.87",
-   "svpct": "0.939"
+   "ga": 24,
+   "sa": 355,
+   "svs": 331,
+   "gaa": "2.06",
+   "svpct": "0.932"
   },
   {
    "name": "Gage Alexander",
@@ -6349,15 +6389,15 @@
   "pp": [
    {
     "team": "MAC",
-    "pct": "22.0%"
+    "pct": "21.3%"
+   },
+   {
+    "team": "PEO",
+    "pct": "26.2%"
    },
    {
     "team": "HSV",
     "pct": "24.4%"
-   },
-   {
-    "team": "PEO",
-    "pct": "25.8%"
    },
    {
     "team": "BHM",
@@ -6365,7 +6405,7 @@
    },
    {
     "team": "QC",
-    "pct": "15.5%"
+    "pct": "15.7%"
    },
    {
     "team": "RNK",
@@ -6389,7 +6429,7 @@
    },
    {
     "team": "PD",
-    "pct": "11.6%"
+    "pct": "11.0%"
    },
    {
     "team": "FAY",
@@ -6398,12 +6438,12 @@
   ],
   "pk": [
    {
-    "team": "PEO",
-    "pct": "85.1%"
+    "team": "QC",
+    "pct": "85.9%"
    },
    {
-    "team": "QC",
-    "pct": "86.7%"
+    "team": "PEO",
+    "pct": "84.7%"
    },
    {
     "team": "KNX",
@@ -6426,12 +6466,12 @@
     "pct": "85.1%"
    },
    {
-    "team": "PD",
-    "pct": "76.0%"
+    "team": "MAC",
+    "pct": "76.8%"
    },
    {
-    "team": "MAC",
-    "pct": "75.4%"
+    "team": "PD",
+    "pct": "76.6%"
    },
    {
     "team": "FAY",
@@ -6452,7 +6492,27 @@
    {
     "name": "Khaden Henry",
     "team": "MAC",
-    "val": "20"
+    "val": "21"
+   },
+   {
+    "name": "Alec Baer",
+    "team": "PEO",
+    "val": "19"
+   },
+   {
+    "name": "Leif Mattson",
+    "team": "QC",
+    "val": "19"
+   },
+   {
+    "name": "Michael McChesney",
+    "team": "PEO",
+    "val": "18"
+   },
+   {
+    "name": "Savva Smirnov",
+    "team": "MAC",
+    "val": "18"
    },
    {
     "name": "Zack Jones",
@@ -6463,21 +6523,6 @@
     "name": "Devin Sanders",
     "team": "QC",
     "val": "18"
-   },
-   {
-    "name": "Leif Mattson",
-    "team": "QC",
-    "val": "18"
-   },
-   {
-    "name": "Michael McChesney",
-    "team": "PEO",
-    "val": "17"
-   },
-   {
-    "name": "Savva Smirnov",
-    "team": "MAC",
-    "val": "17"
    },
    {
     "name": "Bradley Somers",
@@ -6530,11 +6575,6 @@
     "val": "16"
    },
    {
-    "name": "Alec Baer",
-    "team": "PEO",
-    "val": "16"
-   },
-   {
     "name": "Jack Jaunich",
     "team": "HSV",
     "val": "15"
@@ -6559,12 +6599,12 @@
    {
     "name": "Michael McChesney",
     "team": "PEO",
-    "val": "12"
+    "val": "13"
    },
    {
     "name": "Savva Smirnov",
     "team": "MAC",
-    "val": "12"
+    "val": "13"
    },
    {
     "name": "Zack Jones",
@@ -6584,7 +6624,7 @@
    {
     "name": "Charlie Belanger",
     "team": "QC",
-    "val": "8"
+    "val": "9"
    },
    {
     "name": "several tied at",
@@ -6614,19 +6654,19 @@
   ],
   "assists": [
    {
+    "name": "Leif Mattson",
+    "team": "QC",
+    "val": "14"
+   },
+   {
     "name": "Michael Herrera",
     "team": "MAC",
     "val": "14"
    },
    {
-    "name": "Leif Mattson",
-    "team": "QC",
-    "val": "13"
-   },
-   {
     "name": "Alec Baer",
     "team": "PEO",
-    "val": "12"
+    "val": "13"
    },
    {
     "name": "Brandon Stojcevski",
@@ -6652,6 +6692,11 @@
     "name": "several tied at",
     "team": "",
     "val": "10"
+   },
+   {
+    "name": "Alexander Kovalev",
+    "team": "QC",
+    "val": "11"
    },
    {
     "name": "Nikola Murgic",
@@ -6791,7 +6836,7 @@
     "TEAM",
     "MINORS"
    ],
-   "rows": 5
+   "rows": 4
   },
   {
    "title": "(untitled)",
@@ -6915,7 +6960,7 @@
     "TEAM",
     "GWG"
    ],
-   "rows": 5
+   "rows": 3
   },
   {
    "title": "(untitled)",
@@ -7095,7 +7140,7 @@
     "GP",
     "PIM"
    ],
-   "rows": 4
+   "rows": 5
   },
   {
    "title": "(untitled)",
@@ -7115,7 +7160,7 @@
     "TEAM",
     "MAJORS"
    ],
-   "rows": 5
+   "rows": 1
   },
   {
    "title": "(untitled)",
@@ -7125,7 +7170,7 @@
     "TEAM",
     "PPG"
    ],
-   "rows": 3
+   "rows": 4
   },
   {
    "title": "(untitled)",
@@ -7165,7 +7210,7 @@
     "TEAM",
     "PP PTS"
    ],
-   "rows": 5
+   "rows": 2
   },
   {
    "title": "(untitled)",
@@ -7262,7 +7307,7 @@
     "A",
     "PTS"
    ],
-   "rows": 17
+   "rows": 18
   },
   {
    "title": "(untitled)",
@@ -7284,7 +7329,7 @@
     "GP",
     "A"
    ],
-   "rows": 2
+   "rows": 3
   },
   {
    "title": "(untitled)",
@@ -7807,7 +7852,7 @@
     "#",
     "DATES"
    ],
-   "rows": 3
+   "rows": 1
   },
   {
    "title": "Player Streaks",
@@ -7829,7 +7874,7 @@
     "#",
     "DATES"
    ],
-   "rows": 2
+   "rows": 4
   },
   {
    "title": "Player Streaks",
@@ -7895,7 +7940,7 @@
     "#",
     "DATES"
    ],
-   "rows": 2
+   "rows": 1
   },
   {
    "title": "Home Player Streaks",
@@ -7917,7 +7962,7 @@
     "#",
     "DATES"
    ],
-   "rows": 5
+   "rows": 2
   },
   {
    "title": "Home Player Streaks",
@@ -7931,7 +7976,7 @@
    "rows": 5
   },
   {
-   "title": "(untitled)",
+   "title": "Home Player Streaks",
    "headers": [
     "POINTS",
     "TEAM",
@@ -8069,7 +8114,7 @@
     "#",
     "DATES"
    ],
-   "rows": 4
+   "rows": 3
   },
   {
    "title": "Team Streaks",
@@ -8108,7 +8153,7 @@
    "rows": 4
   },
   {
-   "title": "(untitled)",
+   "title": "Team Streaks",
    "headers": [
     "ROAD WINNING",
     "#",
@@ -8123,7 +8168,7 @@
     "#",
     "DATES"
    ],
-   "rows": 3
+   "rows": 4
   },
   {
    "title": "(untitled)",
@@ -8141,7 +8186,7 @@
     "#",
     "DATES"
    ],
-   "rows": 3
+   "rows": 2
   },
   {
    "title": "(untitled)",
@@ -8159,7 +8204,7 @@
     "#",
     "DATES"
    ],
-   "rows": 4
+   "rows": 5
   },
   {
    "title": "(untitled)",
@@ -8195,7 +8240,7 @@
     "#",
     "DATES"
    ],
-   "rows": 2
+   "rows": 1
   },
   {
    "title": "(untitled)",
@@ -8231,7 +8276,7 @@
     "#",
     "DATES"
    ],
-   "rows": 5
+   "rows": 3
   },
   {
    "title": "(untitled)",
@@ -8267,7 +8312,7 @@
     "#",
     "DATES"
    ],
-   "rows": 5
+   "rows": 4
   },
   {
    "title": "(untitled)",
@@ -8477,7 +8522,7 @@
     "DATE",
     "GOALS"
    ],
-   "rows": 3
+   "rows": 4
   },
   {
    "title": "(untitled)",
@@ -8594,7 +8639,7 @@
     "DATE",
     "SHOTS"
    ],
-   "rows": 4
+   "rows": 5
   },
   {
    "title": "(untitled)",
@@ -8890,7 +8935,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 38
+   "rows": 39
   },
   {
    "title": "(untitled)",
@@ -8930,7 +8975,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 32
+   "rows": 33
   },
   {
    "title": "(untitled)",
@@ -8950,7 +8995,7 @@
     "SOW",
     "SOL"
    ],
-   "rows": 6
+   "rows": 7
   },
   {
    "title": "Pensacola Ice Flyers Statistics",
