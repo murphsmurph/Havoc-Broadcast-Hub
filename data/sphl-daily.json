@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-30T23:19:05.504Z",
+ "fetchedAt": "2026-12-31T18:23:19.476Z",
  "sourceUrl": "https://cluster.leaguestat.com/download.php?client_code=sphl&file_path=daily-report/daily-report.html",
- "generatedDate": "2026-12-30",
+ "generatedDate": "2026-12-31",
  "standings": [
   {
    "team": "Peoria",
@@ -5039,6 +5039,32 @@
    "gw": 0
   },
   {
+   "name": "Ethan McLaughlin",
+   "team": "Peoria Rivermen",
+   "gp": 11,
+   "g": 0,
+   "a": 1,
+   "pts": 1,
+   "pm": -3,
+   "pim": 6,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
+   "name": "FAY",
+   "team": "Peoria Rivermen",
+   "gp": 11,
+   "g": 0,
+   "a": 1,
+   "pts": 1,
+   "pm": -3,
+   "pim": 6,
+   "pp": 0,
+   "shg": 0,
+   "gw": 0
+  },
+  {
    "name": "Brandon Della Paolera",
    "team": "Peoria Rivermen",
    "gp": 1,
@@ -9310,7 +9336,7 @@
     "SHA",
     "GW"
    ],
-   "rows": 38
+   "rows": 40
   },
   {
    "title": "(untitled)",
